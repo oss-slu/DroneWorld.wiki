@@ -3,7 +3,7 @@
 **Error 2:** Failed to load settings.json file.
 
 	 Solution:
-	 Launch Blocks.exe, select a map, and choose a simulation vehicle. This will generate the AirSim folder and the settings.json file.
+	 Launch Blocks.exe, and select a map. This will generate the AirSim folder and the settings.json file.
 
 **Error 3:** WARNING:tornado.general:Connect error on fd <xxxx>: WSAECONNREFUSED
 
