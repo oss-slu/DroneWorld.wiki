@@ -28,6 +28,10 @@ cd backend
 ```
 python -m venv venv
 ```
+> To create a virtual environment with a specific version:
+```
+python -3.10 -m venv venv
+````
 3. Activate the virtual environment:  
 - Windows:
 ```powershell
