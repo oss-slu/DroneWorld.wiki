@@ -12,7 +12,7 @@ Ensure your project structure looks like this (simplified):
 backend/                # Python-based backend service
 frontend/               # Node.js-based frontend service
 config/
-    settings.json       # Configuration file for backend
+    settings.json       # Configuration file for AirSim
 docker-compose.yml      # Docker Compose file to orchestrate the services
 ```
 
