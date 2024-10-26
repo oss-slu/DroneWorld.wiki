@@ -9,7 +9,7 @@
 There are two ways to open the Unreal application: Editor mode and Executable mode. Editor mode allows real-time adjustments to the environment but requires Unreal Engine. Executable mode does not require Unreal Engine.
 
 ### Editor mode
-(In-Progress)
+Please contact any member listed in the .github/CODEOWNERS file for access to the Unreal Engine build.
 
 ### Executable mode
 1. Download the latest version of DRV.
