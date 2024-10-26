@@ -70,4 +70,4 @@ Follow these steps to create an AirSim folder in your Documents folder, which is
 2. Navigate to your Documents folder.
 3. Inside the Documents folder, create a new folder named `AirSim`.  
 
-_Note: A folder named `AirSim`, along with `settings.json`, will be automatically created if you load a map in `Blocks.exe`._
+_Note: A folder named `AirSim`, along with `settings.json`, will be automatically created if you load any map in `Blocks.exe`._
