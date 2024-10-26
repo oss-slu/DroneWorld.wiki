@@ -1,8 +1,8 @@
 # Step 1: Prerequisites
 - Python 3.10
 - Node.js
+- [DRV](https://github.com/oss-slu/DroneWorld/releasesdu%2FDocuments%2FDroneWorld)
 - Unreal Engine 5.0 (Optional)
-- [DRV Unreal Engine Binaries](https://sluedu-my.sharepoint.com/personal/ankit_agrawal_1_slu_edu/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fankit%5Fagrawal%5F1%5Fslu%5Fedu%2FDocuments%2FDroneWorld)
 
 # Step 2: Setup
 ## Unreal Engine Application
@@ -12,7 +12,7 @@ There are two ways to open the Unreal application: Editor mode and Executable mo
 (In-Progress)
 
 ### Executable mode
-1. Download the latest `DRV_{version}.zip` from this [link](https://sluedu-my.sharepoint.com/personal/ankit_agrawal_1_slu_edu/_layouts/15/onedrive.aspx?ga=1&id=%2Fpersonal%2Fankit%5Fagrawal%5F1%5Fslu%5Fedu%2FDocuments%2FDroneWorld).
+1. Download the latest version of DRV.
 2. Extract the contents.
 3. Run the `Blocks.exe` file.
 
@@ -65,7 +65,7 @@ npm start
 This will start the frontend server and allow you to access the user interface in your web browser.
 
 # Step 3: Airsim
-Follow these steps to create an AirSim folder in your Documents folder, which is required for testing the report-dashboard and landing page:
+Follow these steps to create an AirSim folder in your Documents folder, which is required for testing the report-dashboard and backend:
 1. Open your file management application.
 2. Navigate to your Documents folder.
 3. Inside the Documents folder, create a new folder named `AirSim`.  
