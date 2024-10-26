@@ -40,12 +40,12 @@ npm start
     - Open a web browser and navigate to http://localhost:3000 (or the URL displayed in your terminal).
     - This interface allows you to interact with the simulation, view data, and control the backend.
 
-# Step 4: Using the Application
-1. Control and View the Simulation:
-    - Use the web interface to interact with the simulation.
-    - You can monitor data and make adjustments as needed from the interface.
-2. Monitor Backend Logs:
-    - Keep the terminal running the backend server open to see any logs or status messages.
-3. Shutting Down:
-    - To stop the simulation, simply close the Blocks.exe window.
-    - To properly shut down the backend and frontend, you need to kill the ports they are using.
+# Step 4: Viewing the Reports
+Once the simulation is complete, you can view the generated reports.
+
+- If using local saving version:
+    - Navigate to the `AirSim/report` directory on your local machine to access the saved reports.
+    - This directory will contain all generated reports and data logs for review.
+- If using an online storage service:
+    - Access the designated online storage location through your web browser or the storage service’s interface.
+    - Reports and logs will be uploaded automatically to the configured online storage option.
