@@ -41,11 +41,13 @@ npm start
     - This interface allows you to interact with the simulation, view data, and control the backend.
 
 # Step 4: Viewing the Reports
-Once the simulation is complete, you can view the generated reports.
+Once the simulation is complete, you can access the generated reports in multiple ways:
 
-- If using local saving version:
+- If using the local saving version:
     - Navigate to the `AirSim/report` directory on your local machine to access the saved reports.
     - This directory will contain all generated reports and data logs for review.
 - If using an online storage service:
-    - Access the designated online storage location through your web browser or the storage service’s interface.
-    - Reports and logs will be uploaded automatically to the configured online storage option.
+    - Access the designated online storage location through your web browser or the service’s interface.
+    - Reports and logs will be automatically uploaded to the configured online storage option.
+- You can also use the frontend React app to view reports:
+    - Navigate to the Reports Dashboard to view and analyze the reports directly within the application.
