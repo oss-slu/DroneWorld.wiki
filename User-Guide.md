@@ -23,7 +23,6 @@ python ./PythonClient/server/simulation_server.py
 
 # Step 3: Starting the Frontend Server
 1. Navigate to the frontend folder of the project.
-
 2. Start the frontend server with the following command:
 ```
 npm start
