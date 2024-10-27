@@ -25,9 +25,9 @@ docker compose up --build
 ```
 This will build the backend and frontend images from the local backend and frontend directories, respectively, and then run them.
 
-## Accessing the Services
-- **Frontend:** Accessible at http://localhost:3000/
-- **Backend:** Accessible at http://localhost:5000/
+## Access the User Interface:
+- Open a web browser and navigate to http://localhost:3000 (or the URL displayed in your terminal).
+- This interface allows you to interact with the simulation, view data, and control the backend.
 
 # Step 3: Managing Containers
 - **Stop all services:**
