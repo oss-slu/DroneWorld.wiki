@@ -6,7 +6,7 @@ This guide covers how to build, run, and manage Docker containers for Drone Worl
 
 # Step 2: Setup
 ## Navigate to the Project Root
-Before running any Docker commands, make sure you are in the root directory of the project, where the docker-compose.yml file is located. This ensures that Docker Compose can correctly find the configuration and build the services.
+Before running any Docker commands, make sure you are in the root directory of the project, where the `docker-compose.yml` file is located. This ensures that Docker Compose can correctly find the configuration and build the services.
 
 ## Building and Running the Containers
 You have two options for setting up the containers: pulling pre-built images from Docker Hub or building the images locally.
