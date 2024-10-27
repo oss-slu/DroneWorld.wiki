@@ -5,25 +5,31 @@ This guide covers how to build, run, and manage Docker containers for Drone Worl
 - Docker Compose: Installed with Docker.
 
 # Step 2: Setup
-## Project Structure
-Ensure your project structure looks like this (simplified):
-```
-backend/                # Python-based backend service
-frontend/               # Node.js-based frontend service
-config/
-    settings.json       # Configuration file for AirSim
-docker-compose.yml      # Docker Compose file to orchestrate the services
-```
+## Navigate to the Project Root
+Before running any Docker commands, make sure you are in the root directory of the project, where the docker-compose.yml file is located. This ensures that Docker Compose can correctly find the configuration and build the services.
 
 ## Building and Running the Containers
-To build and run both services (backend and frontend):  
+You have two options for setting up the containers: pulling pre-built images from Docker Hub or building the images locally.
+
+#### Option 1: Using Pre-built Images
+To use the pre-built images from Docker Hub, run:
+```
+docker compose up
+```
+This will pull the images `mohamdlog/droneworld-backend:v1.0.0` and `mohamdlog/droneworld-frontend:v1.0.0` and run them.
+
+#### Option 2: Building the Images Locally
+If you have made changes to the code or want to build the images from scratch, use:
 ```
 docker compose up --build
 ```
-- **Frontend:** http://localhost:3000
-- **Backend:** http://localhost:5000
+This will build the backend and frontend images from the local backend and frontend directories, respectively, and then run them.
 
-## Managing Containers
+## Accessing the Services
+- **Frontend:** Accessible at http://localhost:3000/
+- **Backend:** Accessible at http://localhost:5000/
+
+# Step 3: Managing Containers
 - **Stop all services:**
 ```
 docker compose down
@@ -33,7 +39,7 @@ docker compose down
 docker compose ps
 ```
 
-## Updating Containers
+# Step 4: Updating Containers
 After making changes to the code, rebuild and restart containers:
 ```
 docker compose up --build
