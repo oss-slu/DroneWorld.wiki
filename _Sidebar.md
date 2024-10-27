@@ -1,9 +1,11 @@
-### Project Documentation
-#### [Home](Home)
-#### [Getting Started](Getting-Started)
-#### [User Guide](User-Guide)
-#### [Docker Guide](Docker-Guide)
-#### [Storage Service Guide](Storage-Service-Guide)
-#### [Simulation Guide](Simulation-Guide)
-#### [Contributing Guide](Contributing-Guide)
-#### [Troubleshooting Common Errors](Troubleshooting-Common-Errors)
+# Project Documentation
+
+## Table of Contents
+- [Home](#home)
+- [Getting Started](#getting-started)
+- [User Guide](#user-guide)
+- [Docker Guide](#docker-guide)
+- [Simulation Guide](#simulation-guide)
+- [Storage Service Guide](#storage-service-guide)
+- [Contributing Guide](#contributing-guide)
+- [Troubleshooting Common Errors](#troubleshooting-common-errors)
