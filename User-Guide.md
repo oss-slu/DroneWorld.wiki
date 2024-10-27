@@ -1,12 +1,5 @@
 This guide explains how to run the application once it is already set up. It covers starting the backend, frontend, and simulation components.
 
-# Overview
-The application consists of three main parts:
-
-- **Unreal Engine Application:** For visual simulations through Executable mode.  
-- **Backend:** Runs the server that processes data and communicates with the Unreal Engine simulation.  
-- **Frontend:** Provides the user interface to interact with the application.
-
 # Step 1: Running the Unreal Engine Application
 1. Locate the `Blocks.exe` file that you downloaded and extracted earlier.
 2. Double-click `Blocks.exe` to run the simulation.
