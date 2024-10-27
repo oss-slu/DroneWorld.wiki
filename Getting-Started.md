@@ -1,3 +1,5 @@
+This guide explains how to set up the application, covering prerequisites, setup procedures, and additional configurations.
+
 # Step 1: Prerequisites
 - Python 3.10
 - Node.js
