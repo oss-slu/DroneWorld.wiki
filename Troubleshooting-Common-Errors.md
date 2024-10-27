@@ -1,3 +1,5 @@
+This guide explains how to address common issues that may arise during setup.
+
 **Note:**
 There are problems using OneDrive because it may prevent files from being detected correctly by AirSim. To resolve this, you need to disconnect your `Documents` folder from OneDrive. This ensures that the AirSim files, such as `settings.json`, are accessible locally without syncing issues.
 
