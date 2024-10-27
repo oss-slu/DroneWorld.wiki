@@ -1,8 +1,8 @@
 This guide covers how to build, run, and manage Docker containers for Drone World.
 
 # Step 1: Prerequisites
-- [Docker](https://docs.docker.com/engine/install/)
-- Docker Compose: Installed with Docker.
+- **Docker:** [Install Docker](https://docs.docker.com/engine/install/)
+- **Docker Compose:** Installed alongside Docker.
 
 # Step 2: Setup
 ## Navigate to the Project Root
