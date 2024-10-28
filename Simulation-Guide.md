@@ -1,7 +1,7 @@
 This guide explains the details of the simulation.
 
 ## Landing Page | http://localhost:3000/
-This is the landing page. If there are no reports to be displayed, then you will be greeted with a welcome message. If there are reports, then you will instead be greeted with the Acceptance Reports.
+This is the landing page. If there are no reports to be displayed, then you will be greeted with a welcome message. If there are reports, then you will instead be greeted with the Acceptance Reports from the Report Dashboard.
 
 ## Creating a Simulation | http://localhost:3000/home
 This page hosts the Requirement ID input. You are able to select options from Requirement ID. The selected Requirement ID will display its title and description.
