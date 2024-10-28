@@ -27,8 +27,8 @@ This step allows you to configure the drones and their missions.
 - **Drone Details:** For each drone, configure the following:
     - **Name:** Assign a unique name to each drone (e.g., "Drone 1").
     - **Mission Type:** Select the mission path the drone will follow:
-    - **Square Path:** The drone will follow a square-shaped flight pattern.
-    - **Circular Path:** The drone will follow a circular-shaped flight pattern.
+        - **Square Path:** The drone will follow a square-shaped flight pattern.
+        - **Circular Path:** The drone will follow a circular-shaped flight pattern.
     - **Drone Type:** Choose the type of drone (e.g., Multi Rotor).
     - **Home Location:** Set the starting location for each drone using Latitude and Longitude coordinates.
     - **Height:** Define the altitude at which the drone will operate, measured in meters.
