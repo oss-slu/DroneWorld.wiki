@@ -58,4 +58,4 @@ Use this tab to simulate varying conditions for testing the robustness of the dr
 - **Wind:** Simulate changes in wind conditions, testing the drone's response to varying wind speeds and directions.
 
 ## Viewing the Reports | http://localhost:3000/report-dashboard
-After completing a simulation and clicking Finish, you will be redirected to the Report Dashboard. This page allows you to view the results of your simulation batches.
+Upon clicking "Finish," the simulation will begin, and you will be redirected to the Report Dashboard. This page provides access to view the results of your simulation batches.
