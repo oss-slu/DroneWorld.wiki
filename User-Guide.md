@@ -8,13 +8,8 @@ This guide explains how to run the application once it is already set up. It cov
 # Step 2: Starting the Backend Server
 1. Navigate to the backend folder where the application files are stored.
 2. Activate the virtual environment:
-- Windows:
 ```powershell
 source venv/Scripts/activate
-```
-- Mac:
-```bash
-source venv/bin/activate
 ```
 3. Start the backend server by running:
 ```
