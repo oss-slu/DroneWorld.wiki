@@ -3,7 +3,7 @@ This guide explains how to set up the application, covering prerequisites, setup
 # Step 1: Prerequisites
 - Python 3.10
 - Node.js
-- [DRV](https://github.com/oss-slu/DroneWorld/releasesdu%2FDocuments%2FDroneWorld)
+- [DRV](https://github.com/oss-slu/DroneWorld/releases/tag/v1.0.0-DRV)
 - Unreal Engine 5.0 (Optional)
 
 # Step 2: Setup
