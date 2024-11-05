@@ -1,4 +1,4 @@
-In Drone World, you can choose between different storage services to manage and store your simulation data.
+This guide provides information on choosing between different storage services to manage and store your simulation data in Drone World.
 
 ## Storage Options Available
 - **Google Cloud Storage**:
