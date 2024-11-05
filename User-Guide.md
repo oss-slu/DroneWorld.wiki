@@ -18,7 +18,7 @@ source venv/bin/activate
 ```
 3. Start the backend server by running:
 ```
-python ./PythonClient/server/simulation_server.py
+py ./PythonClient/server/simulation_server.py
 ```
 
 # Step 3: Starting the Frontend Server
