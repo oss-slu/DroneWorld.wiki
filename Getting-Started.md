@@ -26,20 +26,11 @@ cd backend
 ```
 2. Create a virtual environment:
 ```
-python -m venv venv
-```
-> To create a virtual environment with a specific version:
-```
-python -3.10 -m venv venv
+py -3.10 -m venv venv
 ````
 3. Activate the virtual environment:  
-- Windows:
 ```powershell
 source venv/Scripts/activate
-```
-- Mac:
-```bash
-source venv/bin/activate
 ```
 4. Install the necessary dependencies:
 ```
@@ -47,7 +38,7 @@ pip3 install -r requirements.txt
 ```
 5. Start the server:
 ```
-python ./PythonClient/server/simulation_server.py
+py ./PythonClient/server/simulation_server.py
 ```
 This will start the backend server and allow it to communicate with the Unreal application.
 
