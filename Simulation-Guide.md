@@ -19,6 +19,8 @@ This step allows you to set up the environment conditions for your simulation.
 - **Location:** Enter the Latitude and Longitude to set the starting point of the simulation. You can also adjust the Altitude as needed.
 - **Time of Day:** Input the time of day in a 24-hour format to adjust the lighting conditions during the simulation, affecting visibility and environmental factors.
 
+---
+
 ### Configuring the Mission
 This step allows you to configure the drones and their missions.
 
@@ -39,6 +41,8 @@ This step allows you to configure the drones and their missions.
 - **Magnetometer:** Activate the magnetometer for orientation sensing relative to Earth’s magnetic field.
 - **GPS:** Enable GPS for precise location tracking and navigation during the mission.
 
+---
+
 ### Configuring Test Properties
 This step allows you to set the parameters that will be monitored during the simulation.
 
@@ -50,12 +54,16 @@ This step allows you to set the parameters that will be monitored during the sim
 - **Separation:** Monitor the distance between drones to avoid collisions.
 - **Battery:** Track the battery status of the drones to prevent mid-flight power failures.
 
+---
+
 ### Fuzzy Test Configuration
 Use this tab to simulate varying conditions for testing the robustness of the drones.
 
 - **Time of Day:** Enable this to run tests under different lighting conditions by varying the time of day.
 - **Position:** Test the drone's performance when starting from different positions.
 - **Wind:** Simulate changes in wind conditions, testing the drone's response to varying wind speeds and directions.
+
+---
 
 ## Viewing the Reports | http://localhost:3000/report-dashboard
 Upon clicking "Finish," the simulation will begin, and you will be redirected to the Report Dashboard. This page provides access to view the results of your simulation batches.
