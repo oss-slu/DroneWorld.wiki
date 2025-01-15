@@ -7,7 +7,6 @@ If you have any questions, you are welcome to post in [discussions](https://gith
 ***
 
 ### Latest Releases
-_Note: Any DRV version is compatible with Drone World and Drone World Dockerized_  
 
 **Drone World v1.1.0:**  
 https://github.com/oss-slu/DroneWorld/releases/tag/v1.1.0-Main  
@@ -20,4 +19,4 @@ https://github.com/oss-slu/DroneWorld/releases/tag/v1.0.0-DRV
 
 ***
 
-_Last Updated: 01/12/2025_
+_Last Updated: 01/15/2025_
