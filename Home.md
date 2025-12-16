@@ -2,7 +2,7 @@
 
 This is your starting point for exploring our project. From here, you can access essential guides, documentation, and troubleshooting tips to help you get the most out of Drone World.
 
-If you have any questions, you are welcome to post in [discussions](https://github.com/oss-slu/DroneWorld/discussions) or reach out to [@mohamdlog](https://github.com/mohamdlog).
+If you have any questions, you are welcome to post in [discussions](https://github.com/oss-slu/DroneWorld/discussions) or reach out to [@9LogM](https://github.com/9LogM).
 
 ***
 
